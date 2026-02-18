@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobile Notes App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="exp6.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h2>My Notes</h2>
+
+    <button class="add-btn" onclick="showAddNote()">+ Add Note</button>
+
+    <div id="notesList"></div>
+
+    <!-- Add Note Section -->
+    <div id="addNoteSection" class="hidden">
+        <input type="text" id="noteTitle" placeholder="Enter Title">
+        <textarea id="noteContent" placeholder="Write your note here..."></textarea>
+        <button class="save-btn" onclick="saveNote()">Save</button>
+        <button class="back-btn" onclick="cancelNote()">Cancel</button>
+    </div>
+
+    <!-- View Note Section -->
+    <div id="viewNoteSection" class="view-note hidden">
+        <h3 id="viewTitle"></h3>
+        <p id="viewContent"></p>
+        <button class="edit-btn" onclick="editNote()">Edit</button>
+        <button class="delete-btn" onclick="deleteNote()">Delete</button>
+        <button class="back-btn" onclick="backToList()">Back</button>
+    </div>
+
+</div>
+
+<script src="exp6.js"></script>
+</body>
+</html>

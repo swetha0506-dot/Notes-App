@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.app {
+    width: 360px;
+    height: 640px;
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    padding: 20px;
+    overflow-y: auto;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.add-btn {
+    background: #667eea;
+    color: white;
+    width: 100%;
+}
+
+.save-btn {
+    background: #4CAF50;
+    color: white;
+    width: 100%;
+}
+
+.back-btn {
+    background: #999;
+    color: white;
+    width: 100%;
+}
+
+.edit-btn {
+    background: #4CAF50;
+    color: white;
+}
+
+.delete-btn {
+    background: #f44336;
+    color: white;
+}
+
+.note-item {
+    background: #f3f3f3;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.note-item:hover {
+    background: #e0e0ff;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+.hidden {
+    display: none;
+}
+
+.view-note {
+    margin-top: 15px;
+}
